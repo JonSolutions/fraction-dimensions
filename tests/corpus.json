@@ -1,0 +1,2961 @@
+[
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 3
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              17
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 15,
+            "step": 5
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.7262236114055342,
+      "lyapunov": 2.6508885280878434,
+      "edge_flux": [
+        0.7138134725746428,
+        0.13962727730023144,
+        0.14655925012512586
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 2,
+            "offset": 3
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 7,
+            "step": 9
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 8
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              6,
+              7,
+              17,
+              23
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              16
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5822009830276451,
+      "lyapunov": 5.4206088178131555,
+      "edge_flux": [
+        0.1120746107808904,
+        0.20862825557075337,
+        0.35859426729671223,
+        0.25335028020184486,
+        0.0673525861497992
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 1,
+            "offset": 0
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 14
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 2,
+            "offset": 1
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 2,
+            "offset": 2
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 1,
+            "offset": 0
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              6,
+              8,
+              10,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6012103412477022,
+      "lyapunov": 2.2821886726447027,
+      "edge_flux": [
+        0.306545090927335,
+        0.06247424578433901,
+        0.046465726859633245,
+        0.09901639883067036,
+        0.2154955997170189,
+        0.27000293788100355
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 3,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              5,
+              7,
+              21
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              7,
+              15,
+              16,
+              19,
+              27
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 12
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 1
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 1,
+            "offset": 3
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              6,
+              18,
+              19,
+              26
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 5,
+            "step": 3
+          }
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              10,
+              16,
+              17,
+              27
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6649296853918923,
+      "lyapunov": 3.4054937269759944,
+      "edge_flux": [
+        0.01231833173655542,
+        0.0035619362246862287,
+        0.0030400952214736515,
+        0.01892036318271528,
+        0.004080184834983214,
+        0.018920363182715318,
+        0.6319327763684471,
+        0.3072259492484237
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 6,
+            "step": 8
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              9,
+              10,
+              13,
+              26
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              11,
+              18
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6314637253061474,
+      "lyapunov": 2.907667702185111,
+      "edge_flux": [
+        0.36375995415764667,
+        0.3342920358145362,
+        0.3019480100278172
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 11,
+            "step": 11
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              7,
+              22,
+              23
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              10,
+              14,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5570437123332453,
+      "lyapunov": 7.731932920398138,
+      "edge_flux": [
+        0.647009582198373,
+        0.1753210204178185,
+        0.17766939738380855
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 3
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 3
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              10,
+              11,
+              18
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              2,
+              9,
+              16,
+              20
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              18,
+              23,
+              26,
+              27
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 1,
+            "offset": 2
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6561186277542159,
+      "lyapunov": 1.2610760055612782,
+      "edge_flux": [
+        0.25249342741783126,
+        0.018164294757681772,
+        0.056167412548576566,
+        0.17864275408795335,
+        0.4206814378580792,
+        0.07385067332987788
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 3,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 1,
+            "offset": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 2,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 1
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 1,
+            "offset": 1
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 15,
+            "step": 3
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 8
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6011684023150475,
+      "lyapunov": 3.5152282621880864,
+      "edge_flux": [
+        0.11365271117591662,
+        0.22177584698678313,
+        0.11365271117591674,
+        0.2154901724986835,
+        0.23766638201898516,
+        0.09776217614371491
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 3,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              10,
+              15
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 8,
+            "step": 11
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 3
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              13,
+              16,
+              19,
+              22
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              19,
+              24,
+              27
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 3
+          }
+        },
+        {
+          "src": 2,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 0
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              7,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6456332447627547,
+      "lyapunov": 2.328568250370374,
+      "edge_flux": [
+        0.19841111341649306,
+        0.06899139948908457,
+        0.05674765735588705,
+        0.2976775149928904,
+        0.08049479975275513,
+        0.20739182376958298,
+        0.05402214448418042,
+        0.036263546739126455
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              6,
+              21,
+              24,
+              26
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              8,
+              20,
+              22
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 10,
+            "step": 13
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              11,
+              14
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 1
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "ap",
+            "first": 5,
+            "step": 10
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 6,
+            "step": 14
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 8
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 11,
+            "step": 9
+          }
+        },
+        {
+          "src": 3,
+          "dst": 2,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 2,
+            "offset": 1
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5927033857624794,
+      "lyapunov": 3.521225590535727,
+      "edge_flux": [
+        0.20826178394801137,
+        0.13006621703898189,
+        0.06299763878897666,
+        0.11856331112668216,
+        0.02670083403235228,
+        0.19216761702504861,
+        0.06907498101489828,
+        0.08352639625729874,
+        0.04046247855576185,
+        0.06817874221198819
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              3,
+              4,
+              5,
+              26
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              8,
+              12,
+              16,
+              20,
+              26
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              10,
+              25
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.7809530399811149,
+      "lyapunov": 1.0607156250702907,
+      "edge_flux": [
+        0.8558132273345184,
+        0.10393550670561978,
+        0.04025126595986191
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 0
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              13
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 7
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              14,
+              15,
+              17,
+              26
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "ap",
+            "first": 3,
+            "step": 4
+          }
+        },
+        {
+          "src": 2,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 2,
+            "offset": 0
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              9,
+              14,
+              23,
+              26
+            ]
+          }
+        },
+        {
+          "src": 3,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 6
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5758973792577861,
+      "lyapunov": 7.721978206931662,
+      "edge_flux": [
+        0.025733007399958513,
+        0.0038544967011002384,
+        0.3308429256860739,
+        0.010312828452644465,
+        0.298413816074149,
+        0.032429109611925175,
+        0.015420178947314114,
+        0.2829936371268347
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 7,
+            "step": 7
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              6,
+              15,
+              24,
+              27
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              3,
+              4,
+              18,
+              21
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 0
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              19,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6932564336067985,
+      "lyapunov": 1.713824597040149,
+      "edge_flux": [
+        0.17395380915215056,
+        0.10912775767270023,
+        0.5429646240229988,
+        0.14245939942402877,
+        0.03149440972812172
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              25
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              15,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.4039400257424559,
+      "lyapunov": 3.043076799786155,
+      "edge_flux": [
+        0.3897216023985588,
+        0.41868155152795866,
+        0.1915968460734826
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 12
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 10
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              4,
+              5,
+              27
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 2,
+            "offset": 4
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "ap",
+            "first": 9,
+            "step": 10
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              10,
+              16,
+              17,
+              24
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              12,
+              15,
+              21
+            ]
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 4,
+            "step": 11
+          }
+        },
+        {
+          "src": 3,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              10,
+              16
+            ]
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 4,
+            "step": 5
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6243404758535135,
+      "lyapunov": 3.428302595624234,
+      "edge_flux": [
+        0.13576420099901068,
+        0.03545739880585085,
+        0.13576420099901088,
+        0.2836261515920825,
+        0.1090564820895666,
+        0.08266387852981244,
+        0.059568615255163306,
+        0.015866577944526887,
+        0.04886949465863963,
+        0.006468292785964991,
+        0.08689470634037126
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 2
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              6,
+              18,
+              19,
+              23
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 1,
+            "offset": 4
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 7,
+            "step": 11
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 8
+          }
+        },
+        {
+          "src": 1,
+          "dst": 3,
+          "family": {
+            "kind": "ap",
+            "first": 15,
+            "step": 12
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "ap",
+            "first": 5,
+            "step": 13
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 1
+          }
+        },
+        {
+          "src": 2,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 5
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 1,
+            "offset": 3
+          }
+        },
+        {
+          "src": 3,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 5,
+            "step": 9
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6324840541113367,
+      "lyapunov": 3.641026395683064,
+      "edge_flux": [
+        0.027353464305483258,
+        0.009019413806600804,
+        0.016869761934348203,
+        0.07822051572353775,
+        0.18450198826813682,
+        0.021912436318336784,
+        0.06700787353865965,
+        0.01121264218487803,
+        0.4949815940630223,
+        0.006001702123914601,
+        0.010139119996690638,
+        0.07277948773639115
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 7,
+            "step": 14
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 9
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              21,
+              23,
+              27
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5773935479967368,
+      "lyapunov": 7.671607101515492,
+      "edge_flux": [
+        0.40967613309317363,
+        0.511751017536968,
+        0.07857284936985849
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 2,
+            "offset": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              24,
+              25
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.35597842688470754,
+      "lyapunov": 5.932205475739368,
+      "edge_flux": [
+        0.795041785637058,
+        0.204958214362942
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 3,
+            "step": 13
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              10,
+              17,
+              20,
+              23
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              7,
+              10,
+              24,
+              25,
+              27
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 14,
+            "step": 11
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 3
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 8,
+            "step": 12
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.593680947383822,
+      "lyapunov": 4.728704728897002,
+      "edge_flux": [
+        0.16961636026565155,
+        0.16302659523376747,
+        0.07327128966939558,
+        0.24288764993504688,
+        0.14048930013532754,
+        0.210708804760811
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              8,
+              12,
+              14,
+              15,
+              25
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              6,
+              22,
+              26
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              8,
+              15,
+              18,
+              19,
+              26
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              12,
+              26
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              7,
+              27
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6432758545312611,
+      "lyapunov": 1.3403285859503735,
+      "edge_flux": [
+        0.09229863720268112,
+        0.6267370648369074,
+        0.1639226884950873,
+        0.04171036459803414,
+        0.050588272604646864,
+        0.02474297226264318
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              4,
+              14,
+              22,
+              24
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              13,
+              20
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              6,
+              7,
+              13,
+              27
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5941774385716154,
+      "lyapunov": 1.6478915242168004,
+      "edge_flux": [
+        0.6379089914296311,
+        0.07839860272365232,
+        0.2836924058467167
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 15,
+            "step": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 4,
+            "step": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 7,
+            "step": 4
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.698327670517675,
+      "lyapunov": 4.065606900679152,
+      "edge_flux": [
+        0.22795029911848852,
+        0.4446881178758991,
+        0.3273615830056124
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 1
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              7,
+              11,
+              24,
+              26
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 3,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 2
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 10,
+            "step": 6
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              6,
+              14,
+              20,
+              21
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              19,
+              20,
+              22,
+              25
+            ]
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 2
+          }
+        },
+        {
+          "src": 3,
+          "dst": 3,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.529300971436078,
+      "lyapunov": 5.660908892239019,
+      "edge_flux": [
+        0.24650088316868696,
+        0.13054355092231434,
+        0.037530652305437055,
+        0.007817163492792822,
+        0.20115306737045682,
+        0.08237465796854436,
+        0.1563090617073498,
+        0.09019182146133718,
+        0.04757914160308069
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 1,
+            "offset": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 0
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              11,
+              13,
+              17,
+              25
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 11
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5771911629253633,
+      "lyapunov": 3.63068855654917,
+      "edge_flux": [
+        0.06080171869720685,
+        0.29974339570269226,
+        0.17847724856550273,
+        0.27890977120020194,
+        0.18206786583439633
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 10,
+            "step": 6
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              11,
+              24
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 6
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              3,
+              7,
+              21
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6167069619690432,
+      "lyapunov": 4.059859478002479,
+      "edge_flux": [
+        0.429275700829581,
+        0.027036520273953563,
+        0.11441207806688462,
+        0.2300535430805858,
+        0.199222157748995
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 3,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              1,
+              4,
+              15,
+              23,
+              25
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 2
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 2,
+            "offset": 2
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 2,
+            "step": 10
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 4
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 9,
+            "step": 6
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6088202293004903,
+      "lyapunov": 2.950514949182545,
+      "edge_flux": [
+        0.19290380757634623,
+        0.03116546131536051,
+        0.19290380757634631,
+        0.39012311595560095,
+        0.015845072078225057,
+        0.05295337690797863,
+        0.12410535859014239
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 2
+          }
+        },
+        {
+          "src": 0,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 10
+          }
+        },
+        {
+          "src": 0,
+          "dst": 3,
+          "family": {
+            "kind": "finite",
+            "values": [
+              13,
+              23
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              9,
+              12,
+              19
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 0
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              18,
+              23,
+              25
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 1
+          }
+        },
+        {
+          "src": 2,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 2,
+            "offset": 2
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 9,
+            "step": 14
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 11,
+            "step": 7
+          }
+        },
+        {
+          "src": 3,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              12,
+              15,
+              19,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5700661310571162,
+      "lyapunov": 4.71226910920593,
+      "edge_flux": [
+        0.09125325094106591,
+        0.22891642855274766,
+        0.03447562175150996,
+        0.041919702960399936,
+        0.1813656924688574,
+        0.021962269381999425,
+        0.07283301129676255,
+        0.11494430982913478,
+        0.10502107976924974,
+        0.06825852900721685,
+        0.039050104041055744
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              7,
+              11,
+              12,
+              18
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 3,
+            "step": 7
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 2,
+            "offset": 1
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.6097997614429997,
+      "lyapunov": 3.9233610717131566,
+      "edge_flux": [
+        0.22159528221478278,
+        0.6739328701918998,
+        0.10447184759331733
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 2,
+            "offset": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 8,
+            "step": 6
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 1,
+            "offset": 4
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              10,
+              16,
+              17,
+              20
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 4
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 15,
+            "step": 11
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              6,
+              19,
+              22
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 3
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 3
+          }
+        },
+        {
+          "src": 3,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 3,
+            "step": 14
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5760114686761968,
+      "lyapunov": 5.860008898517856,
+      "edge_flux": [
+        0.07161566675405097,
+        0.23301619205683247,
+        0.22517269905478715,
+        0.0344991211554551,
+        0.0315247074660152,
+        0.2948411632804418,
+        0.043306621610947164,
+        0.022717207010523075,
+        0.00979069553044181,
+        0.033515926080505284
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 1,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 1,
+            "offset": 2
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 4
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.4969347254746512,
+      "lyapunov": 2.7720624895406334,
+      "edge_flux": [
+        0.850558764512154,
+        0.14944123548784605
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              19,
+              20,
+              23,
+              27
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 1,
+            "offset": 2
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 1
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              5,
+              6,
+              12,
+              26
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              10,
+              12,
+              13
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5802033684348967,
+      "lyapunov": 1.8842405106541833,
+      "edge_flux": [
+        0.1989673876622088,
+        0.1284848351358907,
+        0.09833223442837197,
+        0.32745222279809927,
+        0.24676331997542925
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 9,
+            "step": 11
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 3,
+            "step": 11
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              6,
+              7,
+              16,
+              18,
+              25
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              17,
+              26
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "ap",
+            "first": 14,
+            "step": 5
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5947513965799565,
+      "lyapunov": 5.808384636854515,
+      "edge_flux": [
+        0.09724434436831139,
+        0.15432434745299023,
+        0.21298408132543856,
+        0.03858461049586303,
+        0.4968626163573968
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              11,
+              19,
+              24
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 4,
+            "step": 6
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              16,
+              23,
+              27
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 9,
+            "step": 14
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 1,
+            "offset": 4
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.593683078208071,
+      "lyapunov": 5.311591868228297,
+      "edge_flux": [
+        0.1049374596223622,
+        0.7175329453245748,
+        0.07259213543070082,
+        0.06840626047371594,
+        0.036531199148646235
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 3,
+            "offset": 0
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              8,
+              13,
+              15
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              12,
+              19,
+              23,
+              24,
+              25
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              14,
+              16,
+              18
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 11,
+            "step": 11
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5599836435411409,
+      "lyapunov": 3.4800319380191547,
+      "edge_flux": [
+        0.16804956212506347,
+        0.419848589703248,
+        0.12202614302331256,
+        0.09278352838417957,
+        0.19729217676419644
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 4,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 1,
+            "offset": 4
+          }
+        },
+        {
+          "src": 0,
+          "dst": 2,
+          "family": {
+            "kind": "ap",
+            "first": 12,
+            "step": 6
+          }
+        },
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              7,
+              13,
+              19,
+              20
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 2,
+          "family": {
+            "kind": "finite",
+            "values": [
+              3,
+              7,
+              9
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              9,
+              17
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 4,
+            "step": 12
+          }
+        },
+        {
+          "src": 2,
+          "dst": 3,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              16,
+              20,
+              25,
+              26
+            ]
+          }
+        },
+        {
+          "src": 2,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 13,
+            "step": 11
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 1,
+            "mstep": 3,
+            "offset": 1
+          }
+        },
+        {
+          "src": 3,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 2,
+            "mstep": 2,
+            "offset": 0
+          }
+        },
+        {
+          "src": 3,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              8
+            ]
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5969435969686266,
+      "lyapunov": 3.6299286445343717,
+      "edge_flux": [
+        0.07982220923676911,
+        0.11970150957988236,
+        0.1268091301138446,
+        0.09317956709775146,
+        0.10015177635044172,
+        0.15751951240452355,
+        0.10993521853915329,
+        0.10294585813848048,
+        0.04173427817601394,
+        0.024133200211478033,
+        0.04406774015166141
+      ]
+    }
+  },
+  {
+    "case": {
+      "states": 2,
+      "edges": [
+        {
+          "src": 0,
+          "dst": 1,
+          "family": {
+            "kind": "finite",
+            "values": [
+              4,
+              9,
+              25
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              2,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "src": 0,
+          "dst": 0,
+          "family": {
+            "kind": "ap",
+            "first": 11,
+            "step": 12
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "finite",
+            "values": [
+              5,
+              8,
+              9,
+              17
+            ]
+          }
+        },
+        {
+          "src": 1,
+          "dst": 0,
+          "family": {
+            "kind": "square",
+            "m0": 3,
+            "mstep": 3,
+            "offset": 1
+          }
+        }
+      ]
+    },
+    "expected": {
+      "dimension": 0.5773198008452892,
+      "lyapunov": 4.01857027560924,
+      "edge_flux": [
+        0.11866213556422918,
+        0.38826344625924325,
+        0.3744122826122986,
+        0.09175317254777213,
+        0.02690896301645691
+      ]
+    }
+  }
+]

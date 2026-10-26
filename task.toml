@@ -1,0 +1,45 @@
+schema_version = "1.4"
+artifacts = ["/app/cfdim.py", "/app/cfengine"]
+
+[task]
+name = "afterquery/continued-fraction-dimensions"
+description = "Repair a graph-directed continued-fraction pressure engine that must solve hidden finite-state systems with finite, arithmetic-progression, and quadratic digit families and report equilibrium observables."
+authors = [{ name = "Yasharth Singh", email = "yasharthsingh1777@gmail.com" }]
+keywords = ["continued-fractions", "thermodynamic-formalism", "graph-directed-systems", "transfer-operators", "equilibrium-measures", "numerical-spectral-theory"]
+
+[metadata]
+author_name = "Yasharth Singh"
+author_email = "yasharthsingh1777@gmail.com"
+author_organization = "LifeCare Alliance"
+author_profile = "https://www.linkedin.com/in/singhyasharth"
+research_advisor = ""
+referred_by = ""
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "applied-mathematics"
+subfield = "Computational thermodynamic formalism for graph-directed continued-fraction systems"
+category = "Science"
+subcategory = "Applied Mathematics & Scientific Computing"
+tags = ["continued-fractions", "graph-directed-markov-systems", "transfer-operators", "equilibrium-measures", "spectral-radius", "high-precision-computation"]
+expert_time_estimate_hours = 6
+relevant_experience = "Built and cross-validated numerical transfer-operator solvers for continued-fraction Cantor sets, including infinite digit alphabets, Chebyshev collocation, Hurwitz-zeta tail acceleration, and Perron left/right eigenvector observables. The work represented in this bundle is synthetic but follows numerical tasks encountered in thermodynamic formalism and computational dimension theory."
+difficulty_explanation = "The earlier output-only version of this problem was too easy because an agent could derive four constants with one standard two-state transfer operator and stop. This revision instead ships a plausible legacy engine and grades it on hidden graph-directed systems with one to four states, cycles and parallel edges, finite alphabets, slowly convergent arithmetic progressions, and quadratic digit families. A repair must preserve one spectral model across three coupled outputs: the pressure root, the derivative of log spectral radius, and edge equilibrium fluxes. The obvious shortcuts separate naturally: truncating infinite families can give apparently converged low-order answers but fails the slow AP tails; using only a right Perron vector gives correct-looking dimensions but wrong edge masses; and treating each state or edge independently breaks cycles and parallel branches. A complete solution needs a controlled infinite-tail representation, stable interpolation, a block transfer operator, and the left/right Perron pairing. Researchers in Diophantine approximation, dynamical systems, and numerical thermodynamic formalism perform this kind of computation when graph constraints and countable alphabets interact."
+solution_explanation = "The reference constructs a block Chebyshev-Lobatto discretisation of the graph-directed Ruelle operator. Finite digits are summed directly. Arithmetic-progression tails are reduced to Hurwitz-zeta sums after Taylor expanding the interpolated eigenfunction at zero; quadratic families use a convergent binomial/Hurwitz-zeta expansion after extracting the square progression. A Brent solve locates the unique zero of log spectral radius. At the root, matched positive left and right Perron vectors give each edge flux through l_i^T L_e r_j, and a centered derivative of log rho gives the Lyapunov exponent. The implementation uses high-precision construction of the Taylor map to avoid the ill-conditioning of a double-precision Vandermonde inverse."
+verification_explanation = "The verifier is separate and offline, drops the submitted process to uid/gid 65534 while keeping /tests root-only, and invokes only /app/cfdim.py. It first runs two finite gate cases that reject the legacy right-vector-only edge-mass shortcut in under a second. Correct candidates then face 36 hidden solve cases and 576 hidden pressure evaluations spanning one to four states, cycles, parallel edges, finite families, slow arithmetic tails, and square families. Expected values were generated with a separately implemented higher-resolution collocation oracle (38 nodes, longer explicit heads, and a larger Taylor tail) and cross-checked against the 30-node reference. Across all 36 solve cases the largest reference-vs-oracle discrepancies were 1.1e-12 in dimension, 6.1e-7 in Lyapunov exponent, and 2.5e-12 in edge flux; sampled pressure comparisons differed by at most 3.3e-15. The grading bounds are therefore deliberately wider than observed correct-method variation (2e-9 dimension, 2e-5 Lyapunov, 2e-7 flux, 2e-10 pressure) while still sharply rejecting measured defective ablations. In particular, the untouched legacy engine's right-vector-only flux is wrong by 0.30 to 0.52 on the fast gate cases, and direct truncation is not accepted as a convergence guarantee for the infinite-family corpus."
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"
